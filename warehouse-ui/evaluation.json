@@ -1,0 +1,4 @@
+{
+  "env": { "API_BASE_URL": "{api_url}" },
+  "ready_path": "/"
+}
